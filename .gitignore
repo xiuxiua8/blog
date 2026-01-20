@@ -1,0 +1,38 @@
+# OS
+.DS_Store
+
+# IDE
+.vscode/
+.idea/
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyd
+*.so
+*.egg-info/
+.eggs/
+.venv/
+venv/
+ENV/
+.env/
+
+# Testing/coverage
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Type checking/lint/cache
+.mypy_cache/
+.ruff_cache/
+.cache/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Build/dist
+build/
+dist/
+
+# MkDocs build output
+site/

@@ -1,10 +1,10 @@
-site_name: Zilong blog
-site_url: https://zilong.github.io/blog
+site_name: xiuxiua8 blog
+site_url: https://xiuxiua8.github.io/blog
 site_author: Zilong
 site_description: 体系化的计算机课程笔记与项目思考
 
-repo_name: zilong/blog
-repo_url: https://github.com/zilong/blog
+repo_name: xiuxiua8/blog
+repo_url: https://github.com/xiuxiua8/blog
 
 
 theme:
